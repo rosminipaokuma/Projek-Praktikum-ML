@@ -1,0 +1,11 @@
+{
+    "class_names": [
+        "Negatif",
+        "Netral",
+        "Positif"
+    ],
+    "maxlen": 120,
+    "bert_max_length": 128,
+    "num_classes": 3,
+    "bert_model_name": "indobenchmark/indobert-base-p1"
+}
